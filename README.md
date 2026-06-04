@@ -3,11 +3,15 @@
 **An empirical study on calibration under QLoRA fine-tuning, with an agentic inference pipeline and a companion RLHF experiment.**
 
 
-## What This Is
+## About
 
 - Most people who fine-tune language models ask one question: did the accuracy go up? This project asks a different question: did the model become overconfident in the process?
 
-- This repo contains two end-to-end experiments. The first fine-tunes LLaMA 3.2 3B on scientific reasoning using QLoRA, then measures both accuracy and Expected Calibration Error (ECE) across four LoRA ranks to track the accuracy/calibration tradeoff. The second implements a full RLHF pipeline on GPT-2 Medium, reward model training followed by PPO, and finds the opposite tradeoff: RL training improves calibration but slightly hurts accuracy.
+- This repo contains two end-to-end experiments.
+
+- The first fine-tunes LLaMA 3.2 3B on scientific reasoning using QLoRA, then measures both accuracy and Expected Calibration Error (ECE) across four LoRA ranks to track the accuracy/calibration tradeoff.
+  
+- The second implements a full RLHF pipeline on GPT-2 Medium, reward model training followed by PPO, and finds the opposite tradeoff: RL training improves calibration but slightly hurts accuracy.
 
 - Together they make a point worth making: different training paradigms push accuracy and calibration in opposite directions, and neither one gets you both for free.
 
